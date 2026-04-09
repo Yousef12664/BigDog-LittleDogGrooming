@@ -1,0 +1,744 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Big Dog And Little Dog Grooming | Scarborough</title>
+  <meta name="description" content="Big Dog And Little Dog Grooming in Scarborough, Ontario. Friendly dog grooming with a clean, caring, neighborhood feel." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --cream:#f9f3ea;
+      --sand:#efe0c9;
+      --tan:#d4b28a;
+      --brown:#5a3d2b;
+      --brown-deep:#3f2a1e;
+      --green:#6d8b63;
+      --green-dark:#55704c;
+      --white:#ffffff;
+      --line:#e8d8c5;
+      --shadow:0 18px 42px rgba(90,61,43,.12);
+      --soft-shadow:0 10px 25px rgba(90,61,43,.08);
+      --radius:28px;
+      --max:1160px;
+    }
+
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{
+      margin:0;
+      font-family:"Nunito", Arial, sans-serif;
+      color:var(--brown-deep);
+      background:
+        radial-gradient(circle at top right, rgba(212,178,138,.18), transparent 28%),
+        radial-gradient(circle at left, rgba(109,139,99,.11), transparent 24%),
+        linear-gradient(to bottom, #fffaf4, var(--cream));
+      line-height:1.6;
+    }
+
+    a{text-decoration:none;color:inherit}
+    .container{max-width:var(--max);margin:0 auto;padding:0 22px}
+
+    header{
+      position:sticky;
+      top:0;
+      z-index:50;
+      background:rgba(255,250,244,.86);
+      backdrop-filter:blur(12px);
+      border-bottom:1px solid rgba(232,216,197,.9);
+    }
+
+    .nav{
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      padding:14px 0;
+      gap:20px;
+    }
+
+    .brand{
+      display:flex;
+      align-items:center;
+      gap:14px;
+    }
+
+    .logo-paw{
+      width:54px;
+      height:54px;
+      border-radius:18px;
+      background:linear-gradient(135deg, #fff, #f3e7d7);
+      display:grid;
+      place-items:center;
+      box-shadow:var(--soft-shadow);
+      border:1px solid var(--line);
+      flex:0 0 auto;
+    }
+
+    .brand h1{
+      margin:0;
+      font-family:"Baloo 2", cursive;
+      font-size:31px;
+      line-height:.95;
+      color:var(--brown);
+    }
+
+    .brand p{
+      margin:2px 0 0;
+      font-size:13px;
+      text-transform:uppercase;
+      letter-spacing:.1em;
+      color:#876a55;
+      font-weight:800;
+    }
+
+    .nav-links{
+      display:flex;
+      align-items:center;
+      gap:24px;
+      font-weight:800;
+      font-size:14px;
+    }
+
+    .nav-links a{color:#6a5444;transition:.2s ease}
+    .nav-links a:hover{color:var(--green-dark)}
+    .nav-links .book-btn{
+      padding:12px 18px;
+      border-radius:999px;
+      background:var(--green);
+      color:#fff;
+      box-shadow:var(--shadow);
+    }
+
+    .hero{
+      padding:78px 0 54px;
+      overflow:hidden;
+    }
+
+    .hero-grid{
+      display:grid;
+      grid-template-columns:1.08fr .92fr;
+      gap:34px;
+      align-items:center;
+    }
+
+    .eyebrow{
+      display:inline-flex;
+      align-items:center;
+      gap:10px;
+      background:#fff;
+      border:1px solid var(--line);
+      padding:9px 15px;
+      border-radius:999px;
+      font-size:13px;
+      font-weight:800;
+      color:var(--green-dark);
+      box-shadow:var(--soft-shadow);
+      text-transform:uppercase;
+      letter-spacing:.08em;
+    }
+
+    .eyebrow .dot{
+      width:10px;height:10px;border-radius:50%;
+      background:linear-gradient(135deg,var(--green),#8bab81);
+    }
+
+    .hero h2{
+      margin:18px 0 14px;
+      font-family:"Baloo 2", cursive;
+      font-size:76px;
+      line-height:.92;
+      letter-spacing:-.02em;
+      color:var(--brown);
+    }
+
+    .hero p.lead{
+      margin:0;
+      max-width:650px;
+      color:#6f5a4a;
+      font-size:18px;
+      line-height:1.85;
+    }
+
+    .hero-actions{
+      display:flex;
+      flex-wrap:wrap;
+      gap:14px;
+      margin-top:28px;
+    }
+
+    .btn{
+      display:inline-flex;
+      align-items:center;
+      justify-content:center;
+      gap:10px;
+      padding:15px 22px;
+      border-radius:18px;
+      font-size:14px;
+      font-weight:800;
+      transition:.2s ease;
+    }
+
+    .btn-primary{
+      background:linear-gradient(135deg,var(--green),#88a57e);
+      color:#fff;
+      box-shadow:var(--shadow);
+    }
+
+    .btn-primary:hover{transform:translateY(-2px)}
+    .btn-secondary{
+      background:#fff;
+      border:1px solid var(--line);
+      color:var(--brown);
+      box-shadow:var(--soft-shadow);
+    }
+
+    .btn-secondary:hover{
+      transform:translateY(-2px);
+      border-color:var(--tan);
+    }
+
+    .hero-card{
+      background:rgba(255,255,255,.92);
+      border:1px solid var(--line);
+      border-radius:34px;
+      padding:24px;
+      box-shadow:var(--shadow);
+      position:relative;
+      overflow:hidden;
+    }
+
+    .hero-card:before{
+      content:"";
+      position:absolute;
+      right:-60px;
+      top:-60px;
+      width:180px;
+      height:180px;
+      background:radial-gradient(circle, rgba(212,178,138,.25), transparent 70%);
+      pointer-events:none;
+    }
+
+    .pet-illustration{
+      background:linear-gradient(135deg,#fff,#f6ecde);
+      border:1px solid var(--line);
+      border-radius:28px;
+      min-height:360px;
+      display:grid;
+      place-items:center;
+      padding:24px;
+      box-shadow:var(--soft-shadow);
+    }
+
+    .pet-illustration svg{
+      width:100%;
+      max-width:350px;
+      height:auto;
+      display:block;
+    }
+
+    .badge-row{
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      gap:14px;
+      margin-top:14px;
+    }
+
+    .badge{
+      background:#fff;
+      border:1px solid var(--line);
+      border-radius:22px;
+      padding:16px 18px;
+      box-shadow:var(--soft-shadow);
+    }
+
+    .badge small{
+      display:block;
+      font-size:11px;
+      text-transform:uppercase;
+      letter-spacing:.15em;
+      color:#96765f;
+      font-weight:800;
+    }
+
+    .badge strong{
+      display:block;
+      margin-top:8px;
+      font-size:18px;
+      line-height:1.25;
+      color:var(--brown);
+    }
+
+    section{padding:76px 0}
+
+    .section-head{
+      text-align:center;
+      margin-bottom:34px;
+    }
+
+    .tag{
+      color:var(--green-dark);
+      text-transform:uppercase;
+      letter-spacing:.2em;
+      font-size:12px;
+      font-weight:900;
+    }
+
+    .section-head h3{
+      margin:10px 0 10px;
+      font-family:"Baloo 2", cursive;
+      font-size:54px;
+      line-height:1;
+      color:var(--brown);
+    }
+
+    .section-head p{
+      margin:0 auto;
+      max-width:760px;
+      color:#6f5a4a;
+      font-size:16px;
+    }
+
+    .services{
+      display:grid;
+      grid-template-columns:repeat(4,1fr);
+      gap:18px;
+    }
+
+    .service{
+      background:#fff;
+      border:1px solid var(--line);
+      border-radius:28px;
+      padding:26px;
+      box-shadow:var(--soft-shadow);
+      transition:.2s ease;
+    }
+
+    .service:hover{
+      transform:translateY(-4px);
+      box-shadow:var(--shadow);
+    }
+
+    .icon-circle{
+      width:58px;
+      height:58px;
+      border-radius:18px;
+      background:linear-gradient(135deg,#f4e8d8,#fff);
+      border:1px solid var(--line);
+      display:grid;
+      place-items:center;
+      margin-bottom:16px;
+    }
+
+    .service h4{
+      margin:0 0 10px;
+      font-size:22px;
+      line-height:1.2;
+      color:var(--brown);
+    }
+
+    .service p{
+      margin:0;
+      color:#6f5a4a;
+      font-size:14px;
+      line-height:1.8;
+    }
+
+    .why-wrap{
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      gap:22px;
+      align-items:stretch;
+    }
+
+    .panel{
+      background:#fff;
+      border:1px solid var(--line);
+      border-radius:30px;
+      padding:28px;
+      box-shadow:var(--shadow);
+    }
+
+    .review-score{
+      display:flex;
+      align-items:flex-end;
+      gap:12px;
+      margin:10px 0 8px;
+    }
+
+    .review-score .big{
+      font-family:"Baloo 2", cursive;
+      font-size:84px;
+      line-height:.82;
+      color:var(--green-dark);
+    }
+
+    .review-score .outof{
+      color:#7b6452;
+      padding-bottom:12px;
+      font-weight:800;
+    }
+
+    .stars{
+      color:#c79a52;
+      letter-spacing:4px;
+      font-size:22px;
+      margin-bottom:12px;
+    }
+
+    .list{
+      display:grid;
+      gap:12px;
+      margin-top:18px;
+    }
+
+    .list-item{
+      background:#fbf7f1;
+      border:1px solid #f0dfca;
+      border-radius:18px;
+      padding:14px 16px;
+      font-size:14px;
+      color:#624d3f;
+    }
+
+    .hours-grid{
+      display:grid;
+      gap:12px;
+      margin-top:14px;
+    }
+
+    .hours-row{
+      display:flex;
+      justify-content:space-between;
+      gap:18px;
+      padding:13px 0;
+      border-bottom:1px solid #eee2d4;
+      color:#5f493c;
+      font-weight:700;
+    }
+
+    .hours-row:last-child{border-bottom:none}
+
+    .contact-grid{
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      gap:22px;
+    }
+
+    .contact-panel{
+      background:linear-gradient(135deg,var(--brown),#785640);
+      color:#fff;
+      border-radius:30px;
+      padding:30px;
+      box-shadow:var(--shadow);
+    }
+
+    .contact-panel h3{
+      margin:10px 0 10px;
+      font-family:"Baloo 2", cursive;
+      font-size:50px;
+      line-height:.95;
+    }
+
+    .contact-panel p{
+      color:#f5eadf;
+      margin:0 0 12px;
+    }
+
+    .contact-links{
+      display:grid;
+      gap:12px;
+      margin-top:18px;
+    }
+
+    .contact-pill{
+      background:rgba(255,255,255,.09);
+      border:1px solid rgba(255,255,255,.16);
+      border-radius:18px;
+      padding:14px 16px;
+      color:#fff9f3;
+      font-weight:700;
+      word-break:break-word;
+    }
+
+    .map-wrap{
+      background:#fff;
+      border:1px solid var(--line);
+      border-radius:30px;
+      padding:12px;
+      box-shadow:var(--shadow);
+    }
+
+    iframe{
+      width:100%;
+      height:470px;
+      border:0;
+      border-radius:22px;
+    }
+
+    footer{
+      border-top:1px solid var(--line);
+      background:rgba(255,255,255,.85);
+      color:#7a6658;
+    }
+
+    .footer-inner{
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      gap:20px;
+      padding:24px 0;
+      font-size:14px;
+      font-weight:700;
+    }
+
+    @media (max-width: 1040px){
+      .hero-grid,.why-wrap,.contact-grid{grid-template-columns:1fr}
+      .services{grid-template-columns:1fr 1fr}
+      .hero h2{font-size:60px}
+    }
+
+    @media (max-width: 760px){
+      .nav-links{display:none}
+      .hero{padding:60px 0 38px}
+      .hero h2{font-size:46px}
+      .section-head h3,.contact-panel h3{font-size:40px}
+      .services,.badge-row{grid-template-columns:1fr}
+      .review-score .big{font-size:64px}
+      .footer-inner{flex-direction:column;align-items:flex-start}
+      .pet-illustration{min-height:280px}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand">
+        <div class="logo-paw" aria-hidden="true">
+          <svg viewBox="0 0 64 64" width="30" height="30" fill="none">
+            <circle cx="20" cy="17" r="7" fill="#6d8b63"/>
+            <circle cx="42" cy="17" r="7" fill="#6d8b63"/>
+            <circle cx="14" cy="33" r="6" fill="#6d8b63"/>
+            <circle cx="50" cy="33" r="6" fill="#6d8b63"/>
+            <path d="M32 50c-8 0-14-5-14-12 0-6 5-10 10-10 2 0 3 0 4 1 1-1 2-1 4-1 5 0 10 4 10 10 0 7-6 12-14 12Z" fill="#5a3d2b"/>
+          </svg>
+        </div>
+        <div>
+          <h1>Big Dog And Little Dog Grooming</h1>
+          <p>Scarborough Dog Grooming</p>
+        </div>
+      </div>
+
+      <nav class="nav-links">
+        <a href="#services">Services</a>
+        <a href="#why">Why Us</a>
+        <a href="#hours">Hours</a>
+        <a href="#contact">Contact</a>
+        <a href="tel:2893852566" class="book-btn">Call Now</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow"><span class="dot"></span> Clean coats. Happy dogs. Friendly care.</span>
+          <h2>Dog grooming that feels warm, local, and genuinely pet-friendly.</h2>
+          <p class="lead">
+            Big Dog And Little Dog Grooming is a Scarborough grooming shop with a friendly neighborhood feel.
+            This design leans into that personality with warm colors, playful type, and a look that fits a dog-focused business instead of a beauty salon.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="tel:2893852566">Book by Phone</a>
+            <a class="btn btn-secondary" href="#contact">Visit the Shop</a>
+            <a class="btn btn-secondary" target="_blank" rel="noopener noreferrer" href="https://www.instagram.com/bigdoggrooming/">Instagram</a>
+          </div>
+        </div>
+
+        <div class="hero-card">
+          <div class="pet-illustration" aria-hidden="true">
+            <svg viewBox="0 0 420 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="65" y="226" width="290" height="18" rx="9" fill="#D9C0A1"/>
+              <ellipse cx="210" cy="185" rx="94" ry="72" fill="#D4B28A"/>
+              <ellipse cx="212" cy="176" rx="54" ry="50" fill="#F6ECDE"/>
+              <ellipse cx="137" cy="110" rx="32" ry="58" transform="rotate(-28 137 110)" fill="#6D8B63"/>
+              <ellipse cx="282" cy="110" rx="32" ry="58" transform="rotate(28 282 110)" fill="#6D8B63"/>
+              <circle cx="184" cy="164" r="8" fill="#3F2A1E"/>
+              <circle cx="236" cy="164" r="8" fill="#3F2A1E"/>
+              <ellipse cx="210" cy="186" rx="14" ry="10" fill="#5A3D2B"/>
+              <path d="M193 201c9 9 25 9 34 0" stroke="#5A3D2B" stroke-width="6" stroke-linecap="round"/>
+              <ellipse cx="118" cy="153" rx="18" ry="12" fill="#C79A52"/>
+              <ellipse cx="303" cy="153" rx="18" ry="12" fill="#C79A52"/>
+              <rect x="140" y="238" width="24" height="48" rx="12" fill="#D4B28A"/>
+              <rect x="176" y="238" width="24" height="48" rx="12" fill="#D4B28A"/>
+              <rect x="220" y="238" width="24" height="48" rx="12" fill="#D4B28A"/>
+              <rect x="256" y="238" width="24" height="48" rx="12" fill="#D4B28A"/>
+              <path d="M299 203c26 6 45 26 50 48" stroke="#D4B28A" stroke-width="18" stroke-linecap="round"/>
+              <path d="M295 63c14 8 24 20 31 36" stroke="#8BAA81" stroke-width="10" stroke-linecap="round"/>
+              <circle cx="327" cy="78" r="14" fill="#8BAA81"/>
+              <path d="M334 72l7 6 10-12" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+
+          <div class="badge-row">
+            <div class="badge">
+              <small>Location</small>
+              <strong>880 Ellesmere Rd #1A<br>Scarborough, ON</strong>
+            </div>
+            <div class="badge">
+              <small>Contact</small>
+              <strong>(289) 385-2566<br>bigdogandlittledog880@gmail.com</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="services">
+      <div class="container">
+        <div class="section-head">
+          <div class="tag">Services</div>
+          <h3>Made to feel like a real dog grooming shop</h3>
+          <p>
+            The layout, font, colors, and icon style were all adjusted away from the nail-salon look and toward something warmer, friendlier, and more dog-centered.
+          </p>
+        </div>
+
+        <div class="services">
+          <div class="service">
+            <div class="icon-circle">
+              <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="#5a3d2b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M5 6l13 13"/>
+                <path d="M15 4l5 5"/>
+                <path d="M4 15l5 5"/>
+              </svg>
+            </div>
+            <h4>Full Grooming</h4>
+            <p>Position this section for full dog grooming, coat care, tidy trims, and breed-specific styling as needed.</p>
+          </div>
+
+          <div class="service">
+            <div class="icon-circle">
+              <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="#5a3d2b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M8 4h8l2 6H6l2-6Z"/>
+                <path d="M7 10v6a5 5 0 0 0 10 0v-6"/>
+              </svg>
+            </div>
+            <h4>Bath & Freshen Up</h4>
+            <p>A clean, simple block for washing, drying, coat freshening, and getting dogs ready to head home looking neat.</p>
+          </div>
+
+          <div class="service">
+            <div class="icon-circle">
+              <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="#5a3d2b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 3v18"/>
+                <path d="M5 8h14"/>
+                <path d="M7 13h10"/>
+              </svg>
+            </div>
+            <h4>Nails & Cleanup</h4>
+            <p>Use this for nail trims, paw cleanup, light maintenance, and shorter appointments between full grooming visits.</p>
+          </div>
+
+          <div class="service">
+            <div class="icon-circle">
+              <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="#5a3d2b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="8" cy="8" r="2"/>
+                <circle cx="16" cy="8" r="2"/>
+                <path d="M5 18c2-3 5-4 7-4s5 1 7 4"/>
+              </svg>
+            </div>
+            <h4>Friendly Care</h4>
+            <p>Make the shop feel approachable by emphasizing gentle handling, comfort, and a more personal neighborhood experience.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="why" style="background:linear-gradient(180deg, rgba(255,255,255,.3), rgba(239,224,201,.34));">
+      <div class="container">
+        <div class="section-head">
+          <div class="tag">Why This Design Works</div>
+          <h3>More dog shop, less generic template</h3>
+          <p>
+            The business has public Facebook and Instagram pages, and public listings show strong customer ratings, so the site is built to feel welcoming and trustworthy without copying a salon-style layout. 
+          </p>
+        </div>
+
+        <div class="why-wrap">
+          <div class="panel">
+            <div class="tag">Public Rating Snapshot</div>
+            <div class="review-score">
+              <div class="big">4.6</div>
+              <div class="outof">/ 5</div>
+            </div>
+            <div class="stars">★★★★★</div>
+            <p>
+              A public listing reports a 4.6-star rating with 153 reviews, which gives the shop a solid trust signal for new customers.
+            </p>
+            <div class="hero-actions" style="margin-top:22px">
+              <a class="btn btn-primary" target="_blank" rel="noopener noreferrer" href="https://www.facebook.com/p/Big-Dog-Little-Dog-Grooming-100083147291274/">View Facebook</a>
+              <a class="btn btn-secondary" target="_blank" rel="noopener noreferrer" href="https://www.instagram.com/bigdoggrooming/">View Instagram</a>
+            </div>
+          </div>
+
+          <div class="panel" id="hours">
+            <div class="tag">Hours</div>
+            <h4 style="margin:10px 0 0;font-size:28px;color:var(--brown);font-family:'Baloo 2',cursive;">Open all week</h4>
+            <div class="hours-grid">
+              <div class="hours-row"><span>Monday</span><span>8:00 AM – 8:00 PM</span></div>
+              <div class="hours-row"><span>Tuesday</span><span>8:00 AM – 8:00 PM</span></div>
+              <div class="hours-row"><span>Wednesday</span><span>8:00 AM – 8:00 PM</span></div>
+              <div class="hours-row"><span>Thursday</span><span>8:00 AM – 8:00 PM</span></div>
+              <div class="hours-row"><span>Friday</span><span>8:00 AM – 8:00 PM</span></div>
+              <div class="hours-row"><span>Saturday</span><span>8:00 AM – 8:00 PM</span></div>
+              <div class="hours-row"><span>Sunday</span><span>8:00 AM – 8:00 PM</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="container contact-grid">
+        <div class="contact-panel">
+          <div class="tag" style="color:#d8e6d2">Contact</div>
+          <h3>Ready for a cleaner, friendlier online presence?</h3>
+          <p>
+            This contact section is already tailored to the business with the public address, phone number, email, and social links.
+          </p>
+
+          <div class="contact-links">
+            <a class="contact-pill" href="tel:2893852566">Phone: (289) 385-2566</a>
+            <div class="contact-pill">Address: 880 Ellesmere Rd #1A, Scarborough, ON M1P 2W6</div>
+            <a class="contact-pill" href="mailto:bigdogandlittledog880@gmail.com">Email: bigdogandlittledog880@gmail.com</a>
+            <a class="contact-pill" target="_blank" rel="noopener noreferrer" href="https://www.instagram.com/bigdoggrooming/">Instagram: @bigdoggrooming</a>
+          </div>
+
+          <div class="hero-actions">
+            <a class="btn" style="background:#fff;color:var(--brown)" href="tel:2893852566">Call the Shop</a>
+            <a class="btn" style="border:1px solid rgba(255,255,255,.18);color:#fff" target="_blank" rel="noopener noreferrer" href="https://maps.google.com/?q=880+Ellesmere+Rd+%231A,+Scarborough,+ON+M1P+2W6">Get Directions</a>
+          </div>
+        </div>
+
+        <div class="map-wrap">
+          <iframe
+            title="Big Dog And Little Dog Grooming Location"
+            src="https://www.google.com/maps?q=880+Ellesmere+Rd+%231A,+Scarborough,+ON+M1P+2W6&z=15&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>© 2026 Big Dog And Little Dog Grooming. All rights reserved.</div>
+      <div>Warm, playful website concept tailored to a dog grooming business.</div>
+    </div>
+  </footer>
+</body>
+</html>
